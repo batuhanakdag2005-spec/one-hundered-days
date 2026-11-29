@@ -1,22 +1,44 @@
 # Git
+
 MasterFabric Academy Git eğitiminden öğrendiklerimin kişisel arşivi.
+
 ## Purpose
+
 Git ve GitHub'ı komutları uygulayarak öğrenmek. Notlar kendi fork'umda durur: batuhanakdag2005-spec/one-hundered-days.
+
 ## Tools
+
 - Git Bash
 - Git
 - GitHub
+
 ## Progress
-Resmi müfredat 16 senaryodur. Notlarda bunları section olarak tutuyorum.
-| Section | Durum |
+
+Resmi müfredat 16 senaryodur. Her senaryo, ilgili section içinde bir gün klasörüdür.
+
+| Gün | Durum |
 | --- | --- |
-| [Section 1](Section-01/README.md) | Tamamlandı |
-| [Section 2](Section-02/README.md) | Tamamlandı |
-Section 1 ve Section 2 toplam 2 günde tamamlandı. Takvim günü ve bölüm içi konu listesi, o section dosyalarına yazılacak. Burada tahmin yok.
+| [Section 1 / Day 1 — Branching](Section-01/Day-1/example.md) | Tamamlandı |
+| [Section 1 / Day 2 — Merging](Section-01/Day-2/example.md) | Tamamlandı |
+| [Section 1 / Day 3 — Merge Conflict](Section-01/Day-3/example.md) | Tamamlandı |
+| [Section 2 / Day 1 — Remote](Section-02/Day-1/example.md) | Tamamlandı |
+| [Section 2 / Day 2 — Push](Section-02/Day-2/example.md) | Tamamlandı |
+
+Section 1 ve Section 2 toplam 2 günde uygulandı. Notlar senaryo başına bir `Day` klasörüne bölündü.
+
 ## How this repo is organized
-    Learning/Git/
-    ├── README.md
-    ├── progress.md
-    ├── Section-01/
-    └── Section-02/
-Her section klasörünün kendi README.md dosyası olacak. Yeni section, o bölüm bitince eklenecek.
+
+```text
+Learning/Git/
+├── README.md
+├── progress.md
+├── Section-01/
+│   ├── Day-1/example.md
+│   ├── Day-2/example.md
+│   └── Day-3/example.md
+└── Section-02/
+    ├── Day-1/example.md
+    └── Day-2/example.md
+```
+
+Yeni bir senaryo bitince sıradaki section altında yeni bir `Day` klasörü ve `example.md` eklenir.

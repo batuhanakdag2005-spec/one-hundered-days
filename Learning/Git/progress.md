@@ -2,13 +2,16 @@
 
 ## Completed
 
-| Section | Tarih | Süre | Ana konular |
+| Section | Day | Senaryo | Tarih |
 | --- | --- | --- | --- |
-| Section 1 | 27 Kasım 2026 | İki section birlikte 2 gün | Branching, Merging, Merge Conflict |
-| Section 2 | 28 Kasım 2026 | İki section birlikte 2 gün | Remote, Push |
+| Section 1 | Day 1 | Branching | 27 Kasım 2026 |
+| Section 1 | Day 2 | Merging | 27 Kasım 2026 |
+| Section 1 | Day 3 | Resolving Merge Conflicts | 27 Kasım 2026 |
+| Section 2 | Day 1 | Connecting to a Remote | 28 Kasım 2026 |
+| Section 2 | Day 2 | Pushing Changes | 28 Kasım 2026 |
 
-Tarihler, bu notların yazıldığı oturumlardır. Section 1 dal, merge ve conflict uygulamalarıdır. Section 2 remote ve push uygulamalarıdır.
+Section 1 ve Section 2 aynı iki oturumda bitti. `Day` klasörü senaryo sırasıdır, ayrı bir takvim günü değildir.
 
 ## Not yet completed
 
-Section 3 ve sonrası. Resmi müfredat 16 senaryo. Senaryo 10 ve sonrası henüz işlenmedi.
+Scenario 10: Pulling Changes ve sonrası. Resmi müfredat 16 senaryodur.
