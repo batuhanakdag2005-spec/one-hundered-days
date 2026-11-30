@@ -9,9 +9,14 @@
 | Section 1 | Day 3 | Resolving Merge Conflicts | 27 Kasım 2026 |
 | Section 2 | Day 1 | Connecting to a Remote | 28 Kasım 2026 |
 | Section 2 | Day 2 | Pushing Changes | 28 Kasım 2026 |
+| Section 3 | Day 1 | Pulling Changes | 30 Kasım 2026 |
+| Section 3 | Day 2 | Cloning a Repository | 30 Kasım 2026 |
+| Section 3 | Day 3 | Undoing Changes | 30 Kasım 2026 |
 
-Section 1 ve Section 2 aynı iki oturumda bitti. `Day` klasörü senaryo sırasıdır, ayrı bir takvim günü değildir.
+Section 1 ve Section 2 iki oturumda bitti. Section 3 aynı günde üç senaryo olarak uygulandı. `Day` klasörü senaryo sırasıdır.
+
+Lab deposu, not deposundan ayrıdır: https://github.com/batuhanakdag2005-spec/git-project-directory-practice
 
 ## Not yet completed
 
-Scenario 10: Pulling Changes ve sonrası. Resmi müfredat 16 senaryodur.
+Scenario 13: Interactive Rebase ve sonrası. Resmi müfredat 16 senaryodur.
