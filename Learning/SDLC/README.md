@@ -1,0 +1,27 @@
+# SDLC
+
+MasterFabric Academy SDLC eğitiminden öğrendiklerimin kişisel arşivi.
+
+## Purpose
+
+Yazılım geliştirme yaşam döngüsünü resmi gün dersleriyle öğrenmek. Notlar kendi fork'umda durur: batuhanakdag2005-spec/one-hundered-days.
+
+## Progress
+
+Resmi müfredat 16 gündür. Her gün, ilgili section içinde bir `Day` klasörüdür.
+
+| Gün | Durum |
+| --- | --- |
+| [Section 1 / Day 1 — What Is SDLC](Section-01/Day-1/example.md) | Tamamlandı |
+
+## How this repo is organized
+
+```text
+Learning/SDLC/
+├── README.md
+├── progress.md
+└── Section-01/
+    └── Day-1/example.md
+```
+
+Yeni bir gün bitince sıradaki section altında yeni bir `Day` klasörü ve `example.md` eklenir.
