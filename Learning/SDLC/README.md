@@ -13,6 +13,7 @@ Resmi müfredat 16 gündür. Her gün, ilgili section içinde bir `Day` klasör�
 | Gün | Durum |
 | --- | --- |
 | [Section 1 / Day 1 — What Is SDLC](Section-01/Day-1/example.md) | Tamamlandı |
+| [Section 1 / Day 2 — Classic Phases](Section-01/Day-2/example.md) | Tamamlandı |
 
 ## How this repo is organized
 
@@ -21,7 +22,8 @@ Learning/SDLC/
 ├── README.md
 ├── progress.md
 └── Section-01/
-    └── Day-1/example.md
+    ├── Day-1/example.md
+    └── Day-2/example.md
 ```
 
 Yeni bir gün bitince sıradaki section altında yeni bir `Day` klasörü ve `example.md` eklenir.
