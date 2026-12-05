@@ -32,3 +32,14 @@ The product is a smart kitchen assistant for one family. It uses a kitchen panel
 ## Task 4 — Teach-back
 
 First, we choose an SDLC model. We choose Agile because we are developing the product for one family, and we can understand and meet their needs better by collecting feedback. First, we collect the family's requirements. Then, we design the system based on their needs and consider possible risks. Next, we move to Implementation and write the code. We develop the product in small steps, show the results to the family, and make improvements based on their feedback. After Testing, we release the product to the family. During Maintenance, we fix problems and update the system when needed. This way, we follow the SDLC process and improve the Smart Kitchen Assistant based on the family's needs.
+
+## Dictionary
+
+| English | Türkçesi | Açıklama |
+| --- | --- | --- |
+| Case Study | Vaka çalışması | Karar verme pratiği yapmak için kullanılan örnek olay. |
+| Artifact | Çıktı / ürün | Geliştirme sırasında hazırlanan doküman, diyagram veya ürün parçası. |
+| Mitigation | Risk azaltma | Bir riskin etkisini veya gerçekleşme olasılığını azaltan eylem. |
+| impact | etki | Bir riskin veya olayın sonucu üzerindeki etkisi. |
+| likelihood | olasılık | Bir olayın gerçekleşme ihtimali. |
+| produced during development | geliştirme sırasında üretilen | Geliştirme sürecinde ortaya çıkarılan. |
