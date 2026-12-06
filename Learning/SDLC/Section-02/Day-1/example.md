@@ -1,6 +1,6 @@
 # Section 2 / Day 1 — Gathering and Clarifying Needs
 
-Course day 5. Feature: receipt scanning and food inventory in the Smart Kitchen Assistant. Tasks 1 and 2 are done.
+Course day 5. Feature: receipt scanning and food inventory in the Smart Kitchen Assistant. The four tasks are done.
 
 ## Task 1 — Stakeholder Questions
 
@@ -59,3 +59,14 @@ Course day 5. Feature: receipt scanning and food inventory in the Smart Kitchen 
 - **Time:** During the first two weeks, only the inventory feature will be developed.
 - **Legal:** Receipt data cannot be shared without the family's permission.
 - **Technical:** The first version will run only on the existing kitchen panel. A new device, a special scanner, or another screen will not be used.
+
+## Task 4 — Ambiguity Hunt
+
+Vague request: "make it faster."
+
+1. Which part of inventory tracking would you like to be easier: the user interface or adding new products?
+2. Which part of the system would you like to be faster: the voice assistant or the inventory interface?
+3. Which part of inventory tracking would you like to be more accurate: the quantity of products or the expiration dates?
+4. Which part of the system would make it more useful for you?
+
+Question 2 keeps the word "faster" and splits it into two parts. Questions 1, 3, and 4 ask about easier, more accurate, and more useful.

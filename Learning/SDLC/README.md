@@ -16,7 +16,7 @@ Resmi müfredat 16 gündür. Her gün, ilgili section içinde bir `Day` klasör�
 | [Section 1 / Day 2 — Classic Phases](Section-01/Day-2/example.md) | Tamamlandı |
 | [Section 1 / Day 3 — Models](Section-01/Day-3/example.md) | Tamamlandı |
 | [Section 1 / Day 4 — Practice](Section-01/Day-4/example.md) | Tamamlandı |
-| [Section 2 / Day 1 — Discovery](Section-02/Day-1/example.md) | Task 1–3 tamam |
+| [Section 2 / Day 1 — Discovery](Section-02/Day-1/example.md) | Tamamlandı |
 
 ## How this repo is organized
 
