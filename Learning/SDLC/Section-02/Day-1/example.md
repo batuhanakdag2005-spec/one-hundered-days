@@ -52,3 +52,10 @@ Course day 5. Feature: receipt scanning and food inventory in the Smart Kitchen 
 1. Önce problemi belirledik: Aile stoklarını takip etmekte veya mutfak işlerini planlamakta zorlanıyor olabilir.
 2. Sonra olası zorlukları düşündük: Örneğin, ürünlerin son tüketim tarihini unutmak ya da yeni alınan ürünleri stoğa eklemeyi zahmetli bulmak.
 3. Son olarak çözümü ayırdık: Bildirim göndermek, fişi taramak veya tarif önermek gibi özellikler.
+
+## Task 3 — Constraints
+
+- **Business:** The first version is developed for one family.
+- **Time:** During the first two weeks, only the inventory feature will be developed.
+- **Legal:** Receipt data cannot be shared without the family's permission.
+- **Technical:** The first version will run only on the existing kitchen panel. A new device, a special scanner, or another screen will not be used.
