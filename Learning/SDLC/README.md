@@ -20,6 +20,9 @@ Resmi müfredat 16 gündür. Her gün, ilgili section içinde bir `Day` klasör�
 | [Section 2 / Day 2 — Stories](Section-02/Day-2/example.md) | Tamamlandı |
 | [Section 2 / Day 3 — Design sketch](Section-02/Day-3/example.md) | Tamamlandı |
 | [Section 2 / Day 4 — Mini-spec](Section-02/Day-4/example.md) | Tamamlandı |
+| [Section 3 / Day 2 — Code review](Section-03/Day-2/example.md) | Tamamlandı |
+| [Section 3 / Day 3 — Testing](Section-03/Day-3/example.md) | Tamamlandı |
+| [Section 3 / Day 4 — Release](Section-03/Day-4/example.md) | Tamamlandı |
 
 ## How this repo is organized
 
@@ -32,8 +35,12 @@ Learning/SDLC/
 │   ├── Day-2/example.md
 │   ├── Day-3/example.md
 │   └── Day-4/example.md
-└── Section-02/
-    ├── Day-1/example.md
+├── Section-02/
+│   ├── Day-1/example.md
+│   ├── Day-2/example.md
+│   ├── Day-3/example.md
+│   └── Day-4/example.md
+└── Section-03/
     ├── Day-2/example.md
     ├── Day-3/example.md
     └── Day-4/example.md

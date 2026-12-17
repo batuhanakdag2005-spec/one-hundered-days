@@ -12,9 +12,12 @@
 | Section 2 | Day 2 | User Stories and Acceptance Criteria | 7 Aralık 2026 |
 | Section 2 | Day 3 | High-Level Design and Architecture Sketch | 9 Aralık 2026 |
 | Section 2 | Day 4 | Practice Project and Review | 9 Aralık 2026 |
+| Section 3 | Day 2 | Code Review and Collaboration | 17 Aralık 2026 |
+| Section 3 | Day 3 | Testing in the Life Cycle | 17 Aralık 2026 |
+| Section 3 | Day 4 | Release Readiness and CI Basics | 17 Aralık 2026 |
 
-`Day` klasörü ders sırasıdır. Gün 1–4, SDLC Fundamentals fazıdır. Bu faz bitti. Gün 5–8, Requirements & Design fazıdır. Bu faz da bitti.
+`Day` klasörü ders sırasıdır. Gün 1–4, SDLC Fundamentals fazıdır. Gün 5–8, Requirements & Design fazıdır. İkisi de bitti. Gün 10–12, Build, Quality & Release fazının ders notlarıdır.
 
 ## Not yet completed
 
-Day 9 ve sonrası. Sıradaki faz gün 9–12, Build, Quality & Release. Resmi müfredat 16 gündür.
+Day 9 açık. Stok ekranı dilimi sohbette başladı ve arşive yazılmadı. Day 13 ve sonrası, Operate, Improve & Capstone fazıdır. Resmi müfredat 16 gündür.
